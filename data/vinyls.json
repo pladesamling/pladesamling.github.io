@@ -14059,7 +14059,7 @@
     "genres": "Electronic",
     "format": "Vinyl 12\"",
     "priceNow": 65,
-    "status": "available"
+    "status": "sold"
   },
   {
     "id": 953,
@@ -14521,7 +14521,7 @@
     "genres": "Electronic",
     "format": "Vinyl 12\"",
     "priceNow": 50,
-    "status": "available"
+    "status": "sold"
   },
   {
     "id": 978,
@@ -23089,7 +23089,7 @@
     "genres": "Electronic, Pop",
     "format": "Vinyl 12\"",
     "priceNow": 65,
-    "status": "available"
+    "status": "sold"
   },
   {
     "id": 2512,
