@@ -6821,7 +6821,7 @@
     "genres": "Electronic, Pop",
     "format": "Vinyl 12\"",
     "priceNow": 80,
-    "status": "available"
+    "status": "sold"
   },
   {
     "id": 1306,
@@ -10685,7 +10685,7 @@
     "genres": "Funk / Soul",
     "format": "Vinyl 12\"",
     "priceNow": 30,
-    "status": "available"
+    "status": "sold"
   },
   {
     "id": 2135,
@@ -14367,7 +14367,7 @@
     "genres": "Electronic, Funk / Soul, Pop",
     "format": "Vinyl 12\"",
     "priceNow": 40,
-    "status": "available"
+    "status": "sold"
   },
   {
     "id": 1983,
